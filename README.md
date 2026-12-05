@@ -86,9 +86,9 @@ The result should match the checksum on the release page.
 - **Demos and screen recordings:** clean, repeatable typing for tutorials and videos
 - **Typing and UI experiments:** try realistic typing patterns
 
-### Responsible use
+### Disclaimer
 
-Don't use AutoTyper to pass off work as your own where that isn't allowed, such as school assignments, exams or anything covered by an academic integrity policy. Tools like Google Docs keep a revision history, and many schools and employers check it. You're responsible for following the rules that apply to you.
+AutoTyper is a tool, and what you use it for is up to you. I'm not responsible for how it's used or for anything that results from using it, including breaking the rules of a school, workplace, website or game. You're responsible for following the rules that apply to you. The software is provided "as is", without warranty of any kind (see the [LICENSE](LICENSE)).
 
 ---
 
