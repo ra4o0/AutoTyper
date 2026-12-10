@@ -4,101 +4,101 @@
 
 # AutoTyper
 
-**Paste your text, click any text box, and AutoTyper types it out for you** with natural speed, optional typos and automatic corrections.
+**&#x50;&#x61;&#x73;&#x74;&#x65;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x20;&#x74;&#x65;&#x78;&#x74;&#x2C;&#x20;&#x63;&#x6C;&#x69;&#x63;&#x6B;&#x20;&#x61;&#x6E;&#x79;&#x20;&#x74;&#x65;&#x78;&#x74;&#x20;&#x62;&#x6F;&#x78;&#x2C;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x41;&#x75;&#x74;&#x6F;&#x54;&#x79;&#x70;&#x65;&#x72;&#x20;&#x74;&#x79;&#x70;&#x65;&#x73;&#x20;&#x69;&#x74;&#x20;&#x6F;&#x75;&#x74;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x79;&#x6F;&#x75;** &#x77;&#x69;&#x74;&#x68;&#x20;&#x6E;&#x61;&#x74;&#x75;&#x72;&#x61;&#x6C;&#x20;&#x73;&#x70;&#x65;&#x65;&#x64;&#x2C;&#x20;&#x6F;&#x70;&#x74;&#x69;&#x6F;&#x6E;&#x61;&#x6C;&#x20;&#x74;&#x79;&#x70;&#x6F;&#x73;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x61;&#x75;&#x74;&#x6F;&#x6D;&#x61;&#x74;&#x69;&#x63;&#x20;&#x63;&#x6F;&#x72;&#x72;&#x65;&#x63;&#x74;&#x69;&#x6F;&#x6E;&#x73;&#x2E;
 
-Free, open source, and no installation. **Download one file, run it, done.**
+&#x46;&#x72;&#x65;&#x65;&#x2C;&#x20;&#x6F;&#x70;&#x65;&#x6E;&#x20;&#x73;&#x6F;&#x75;&#x72;&#x63;&#x65;&#x2C;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x6E;&#x6F;&#x20;&#x69;&#x6E;&#x73;&#x74;&#x61;&#x6C;&#x6C;&#x61;&#x74;&#x69;&#x6F;&#x6E;&#x2E;&#x20;**&#x44;&#x6F;&#x77;&#x6E;&#x6C;&#x6F;&#x61;&#x64;&#x20;&#x6F;&#x6E;&#x65;&#x20;&#x66;&#x69;&#x6C;&#x65;&#x2C;&#x20;&#x72;&#x75;&#x6E;&#x20;&#x69;&#x74;&#x2C;&#x20;&#x64;&#x6F;&#x6E;&#x65;&#x2E;**
 
-Made by **ra4o**.
+&#x4D;&#x61;&#x64;&#x65;&#x20;&#x62;&#x79;&#x20;**&#x72;&#x61;&#x34;&#x6F;**.
 
 ---
 
 ## Download
 
-1. Go to the [**Releases**](../../releases) page.
-2. Download **`AutoTyper.exe`**.
-3. Double-click it.
+1. &#x47;&#x6F;&#x20;&#x74;&#x6F;&#x20;&#x74;&#x68;&#x65;&#x20;[**&#x52;&#x65;&#x6C;&#x65;&#x61;&#x73;&#x65;&#x73;**](../../releases) &#x70;&#x61;&#x67;&#x65;&#x2E;
+2. &#x44;&#x6F;&#x77;&#x6E;&#x6C;&#x6F;&#x61;&#x64;&#x20;**`AutoTyper.exe`**.
+3. &#x44;&#x6F;&#x75;&#x62;&#x6C;&#x65;&#x2D;&#x63;&#x6C;&#x69;&#x63;&#x6B;&#x20;&#x69;&#x74;&#x2E;
 
-That's all. You don't need Python, you don't need to install anything, and there are no extra files. Everything the app needs is packed inside that one `.exe`.
+&#x54;&#x68;&#x61;&#x74;&#x27;&#x73;&#x20;&#x61;&#x6C;&#x6C;&#x2E;&#x20;&#x59;&#x6F;&#x75;&#x20;&#x64;&#x6F;&#x6E;&#x27;&#x74;&#x20;&#x6E;&#x65;&#x65;&#x64;&#x20;&#x50;&#x79;&#x74;&#x68;&#x6F;&#x6E;&#x2C;&#x20;&#x79;&#x6F;&#x75;&#x20;&#x64;&#x6F;&#x6E;&#x27;&#x74;&#x20;&#x6E;&#x65;&#x65;&#x64;&#x20;&#x74;&#x6F;&#x20;&#x69;&#x6E;&#x73;&#x74;&#x61;&#x6C;&#x6C;&#x20;&#x61;&#x6E;&#x79;&#x74;&#x68;&#x69;&#x6E;&#x67;&#x2C;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x74;&#x68;&#x65;&#x72;&#x65;&#x20;&#x61;&#x72;&#x65;&#x20;&#x6E;&#x6F;&#x20;&#x65;&#x78;&#x74;&#x72;&#x61;&#x20;&#x66;&#x69;&#x6C;&#x65;&#x73;&#x2E;&#x20;&#x45;&#x76;&#x65;&#x72;&#x79;&#x74;&#x68;&#x69;&#x6E;&#x67;&#x20;&#x74;&#x68;&#x65;&#x20;&#x61;&#x70;&#x70;&#x20;&#x6E;&#x65;&#x65;&#x64;&#x73;&#x20;&#x69;&#x73;&#x20;&#x70;&#x61;&#x63;&#x6B;&#x65;&#x64;&#x20;&#x69;&#x6E;&#x73;&#x69;&#x64;&#x65;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x6F;&#x6E;&#x65; `.exe`.
 
-> **Windows shows "Windows protected your PC"?**
-> That happens with any new app from an independent developer, because code-signing certificates cost money. Click **More info**, then **Run anyway**. See [Is it safe?](#is-it-safe) below if you'd like to check for yourself first.
+> **&#x57;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x73;&#x20;&#x73;&#x68;&#x6F;&#x77;&#x73;&#x20;&#x22;&#x57;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x73;&#x20;&#x70;&#x72;&#x6F;&#x74;&#x65;&#x63;&#x74;&#x65;&#x64;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x20;&#x50;&#x43;&#x22;&#x3F;**
+> &#x54;&#x68;&#x61;&#x74;&#x20;&#x68;&#x61;&#x70;&#x70;&#x65;&#x6E;&#x73;&#x20;&#x77;&#x69;&#x74;&#x68;&#x20;&#x61;&#x6E;&#x79;&#x20;&#x6E;&#x65;&#x77;&#x20;&#x61;&#x70;&#x70;&#x20;&#x66;&#x72;&#x6F;&#x6D;&#x20;&#x61;&#x6E;&#x20;&#x69;&#x6E;&#x64;&#x65;&#x70;&#x65;&#x6E;&#x64;&#x65;&#x6E;&#x74;&#x20;&#x64;&#x65;&#x76;&#x65;&#x6C;&#x6F;&#x70;&#x65;&#x72;&#x2C;&#x20;&#x62;&#x65;&#x63;&#x61;&#x75;&#x73;&#x65;&#x20;&#x63;&#x6F;&#x64;&#x65;&#x2D;&#x73;&#x69;&#x67;&#x6E;&#x69;&#x6E;&#x67;&#x20;&#x63;&#x65;&#x72;&#x74;&#x69;&#x66;&#x69;&#x63;&#x61;&#x74;&#x65;&#x73;&#x20;&#x63;&#x6F;&#x73;&#x74;&#x20;&#x6D;&#x6F;&#x6E;&#x65;&#x79;&#x2E;&#x20;&#x43;&#x6C;&#x69;&#x63;&#x6B;&#x20;**&#x4D;&#x6F;&#x72;&#x65;&#x20;&#x69;&#x6E;&#x66;&#x6F;**&#x2C;&#x20;&#x74;&#x68;&#x65;&#x6E;&#x20;**&#x52;&#x75;&#x6E;&#x20;&#x61;&#x6E;&#x79;&#x77;&#x61;&#x79;**. &#x53;&#x65;&#x65;&#x20;[&#x49;&#x73;&#x20;&#x69;&#x74;&#x20;&#x73;&#x61;&#x66;&#x65;&#x3F;](#is-it-safe) &#x62;&#x65;&#x6C;&#x6F;&#x77;&#x20;&#x69;&#x66;&#x20;&#x79;&#x6F;&#x75;&#x27;&#x64;&#x20;&#x6C;&#x69;&#x6B;&#x65;&#x20;&#x74;&#x6F;&#x20;&#x63;&#x68;&#x65;&#x63;&#x6B;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x73;&#x65;&#x6C;&#x66;&#x20;&#x66;&#x69;&#x72;&#x73;&#x74;&#x2E;
 
-Windows 10 and 11, 64-bit.
+&#x57;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x73;&#x20;&#x31;&#x30;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x31;&#x31;&#x2C;&#x20;&#x36;&#x34;&#x2D;&#x62;&#x69;&#x74;&#x2E;
 
 ---
 
 ## Is it safe?
 
-You shouldn't have to take anyone's word for it, so here's what you can check yourself.
+&#x59;&#x6F;&#x75;&#x20;&#x73;&#x68;&#x6F;&#x75;&#x6C;&#x64;&#x6E;&#x27;&#x74;&#x20;&#x68;&#x61;&#x76;&#x65;&#x20;&#x74;&#x6F;&#x20;&#x74;&#x61;&#x6B;&#x65;&#x20;&#x61;&#x6E;&#x79;&#x6F;&#x6E;&#x65;&#x27;&#x73;&#x20;&#x77;&#x6F;&#x72;&#x64;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x69;&#x74;&#x2C;&#x20;&#x73;&#x6F;&#x20;&#x68;&#x65;&#x72;&#x65;&#x27;&#x73;&#x20;&#x77;&#x68;&#x61;&#x74;&#x20;&#x79;&#x6F;&#x75;&#x20;&#x63;&#x61;&#x6E;&#x20;&#x63;&#x68;&#x65;&#x63;&#x6B;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x73;&#x65;&#x6C;&#x66;&#x2E;
 
-- **It's fully open source.** The whole program is one file, [`autotyper.py`](autotyper.py). Read it, run it, or build the exe yourself. The exe in Releases is built from exactly this code.
-- **No internet access.** The code doesn't import any networking libraries, doesn't send anything anywhere, and has no analytics, telemetry or auto-update.
-- **No keystroke logging.** The app listens for keys globally only so your hotkeys (F8 start, F9 pause, Esc stop) work while another window is focused. It compares them against your hotkeys and does not store or send what you type.
-- **Settings stay on your PC.** The only file it writes is `%APPDATA%\AutoTyper\settings.json` (theme, speed and similar). Delete that folder and nothing is left behind.
-- **It only types text you pasted.** It types into whichever window you click, and only when you press Start. Esc stops it immediately.
+- **&#x49;&#x74;&#x27;&#x73;&#x20;&#x66;&#x75;&#x6C;&#x6C;&#x79;&#x20;&#x6F;&#x70;&#x65;&#x6E;&#x20;&#x73;&#x6F;&#x75;&#x72;&#x63;&#x65;&#x2E;** &#x54;&#x68;&#x65;&#x20;&#x77;&#x68;&#x6F;&#x6C;&#x65;&#x20;&#x70;&#x72;&#x6F;&#x67;&#x72;&#x61;&#x6D;&#x20;&#x69;&#x73;&#x20;&#x6F;&#x6E;&#x65;&#x20;&#x66;&#x69;&#x6C;&#x65;&#x2C; [`autotyper.py`](autotyper.py). &#x52;&#x65;&#x61;&#x64;&#x20;&#x69;&#x74;&#x2C;&#x20;&#x72;&#x75;&#x6E;&#x20;&#x69;&#x74;&#x2C;&#x20;&#x6F;&#x72;&#x20;&#x62;&#x75;&#x69;&#x6C;&#x64;&#x20;&#x74;&#x68;&#x65;&#x20;&#x65;&#x78;&#x65;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x73;&#x65;&#x6C;&#x66;&#x2E;&#x20;&#x54;&#x68;&#x65;&#x20;&#x65;&#x78;&#x65;&#x20;&#x69;&#x6E;&#x20;&#x52;&#x65;&#x6C;&#x65;&#x61;&#x73;&#x65;&#x73;&#x20;&#x69;&#x73;&#x20;&#x62;&#x75;&#x69;&#x6C;&#x74;&#x20;&#x66;&#x72;&#x6F;&#x6D;&#x20;&#x65;&#x78;&#x61;&#x63;&#x74;&#x6C;&#x79;&#x20;&#x74;&#x68;&#x69;&#x73;&#x20;&#x63;&#x6F;&#x64;&#x65;&#x2E;
+- **&#x4E;&#x6F;&#x20;&#x69;&#x6E;&#x74;&#x65;&#x72;&#x6E;&#x65;&#x74;&#x20;&#x61;&#x63;&#x63;&#x65;&#x73;&#x73;&#x2E;** &#x54;&#x68;&#x65;&#x20;&#x63;&#x6F;&#x64;&#x65;&#x20;&#x64;&#x6F;&#x65;&#x73;&#x6E;&#x27;&#x74;&#x20;&#x69;&#x6D;&#x70;&#x6F;&#x72;&#x74;&#x20;&#x61;&#x6E;&#x79;&#x20;&#x6E;&#x65;&#x74;&#x77;&#x6F;&#x72;&#x6B;&#x69;&#x6E;&#x67;&#x20;&#x6C;&#x69;&#x62;&#x72;&#x61;&#x72;&#x69;&#x65;&#x73;&#x2C;&#x20;&#x64;&#x6F;&#x65;&#x73;&#x6E;&#x27;&#x74;&#x20;&#x73;&#x65;&#x6E;&#x64;&#x20;&#x61;&#x6E;&#x79;&#x74;&#x68;&#x69;&#x6E;&#x67;&#x20;&#x61;&#x6E;&#x79;&#x77;&#x68;&#x65;&#x72;&#x65;&#x2C;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x68;&#x61;&#x73;&#x20;&#x6E;&#x6F;&#x20;&#x61;&#x6E;&#x61;&#x6C;&#x79;&#x74;&#x69;&#x63;&#x73;&#x2C;&#x20;&#x74;&#x65;&#x6C;&#x65;&#x6D;&#x65;&#x74;&#x72;&#x79;&#x20;&#x6F;&#x72;&#x20;&#x61;&#x75;&#x74;&#x6F;&#x2D;&#x75;&#x70;&#x64;&#x61;&#x74;&#x65;&#x2E;
+- **&#x4E;&#x6F;&#x20;&#x6B;&#x65;&#x79;&#x73;&#x74;&#x72;&#x6F;&#x6B;&#x65;&#x20;&#x6C;&#x6F;&#x67;&#x67;&#x69;&#x6E;&#x67;&#x2E;** &#x54;&#x68;&#x65;&#x20;&#x61;&#x70;&#x70;&#x20;&#x6C;&#x69;&#x73;&#x74;&#x65;&#x6E;&#x73;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x6B;&#x65;&#x79;&#x73;&#x20;&#x67;&#x6C;&#x6F;&#x62;&#x61;&#x6C;&#x6C;&#x79;&#x20;&#x6F;&#x6E;&#x6C;&#x79;&#x20;&#x73;&#x6F;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x20;&#x68;&#x6F;&#x74;&#x6B;&#x65;&#x79;&#x73;&#x20;&#x28;&#x46;&#x38;&#x20;&#x73;&#x74;&#x61;&#x72;&#x74;&#x2C;&#x20;&#x46;&#x39;&#x20;&#x70;&#x61;&#x75;&#x73;&#x65;&#x2C;&#x20;&#x45;&#x73;&#x63;&#x20;&#x73;&#x74;&#x6F;&#x70;&#x29;&#x20;&#x77;&#x6F;&#x72;&#x6B;&#x20;&#x77;&#x68;&#x69;&#x6C;&#x65;&#x20;&#x61;&#x6E;&#x6F;&#x74;&#x68;&#x65;&#x72;&#x20;&#x77;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x20;&#x69;&#x73;&#x20;&#x66;&#x6F;&#x63;&#x75;&#x73;&#x65;&#x64;&#x2E;&#x20;&#x49;&#x74;&#x20;&#x63;&#x6F;&#x6D;&#x70;&#x61;&#x72;&#x65;&#x73;&#x20;&#x74;&#x68;&#x65;&#x6D;&#x20;&#x61;&#x67;&#x61;&#x69;&#x6E;&#x73;&#x74;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x20;&#x68;&#x6F;&#x74;&#x6B;&#x65;&#x79;&#x73;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x64;&#x6F;&#x65;&#x73;&#x20;&#x6E;&#x6F;&#x74;&#x20;&#x73;&#x74;&#x6F;&#x72;&#x65;&#x20;&#x6F;&#x72;&#x20;&#x73;&#x65;&#x6E;&#x64;&#x20;&#x77;&#x68;&#x61;&#x74;&#x20;&#x79;&#x6F;&#x75;&#x20;&#x74;&#x79;&#x70;&#x65;&#x2E;
+- **&#x53;&#x65;&#x74;&#x74;&#x69;&#x6E;&#x67;&#x73;&#x20;&#x73;&#x74;&#x61;&#x79;&#x20;&#x6F;&#x6E;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x20;&#x50;&#x43;&#x2E;** &#x54;&#x68;&#x65;&#x20;&#x6F;&#x6E;&#x6C;&#x79;&#x20;&#x66;&#x69;&#x6C;&#x65;&#x20;&#x69;&#x74;&#x20;&#x77;&#x72;&#x69;&#x74;&#x65;&#x73;&#x20;&#x69;&#x73; `%APPDATA%\AutoTyper\settings.json` &#x28;&#x74;&#x68;&#x65;&#x6D;&#x65;&#x2C;&#x20;&#x73;&#x70;&#x65;&#x65;&#x64;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x73;&#x69;&#x6D;&#x69;&#x6C;&#x61;&#x72;&#x29;&#x2E; &#x44;&#x65;&#x6C;&#x65;&#x74;&#x65;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x66;&#x6F;&#x6C;&#x64;&#x65;&#x72;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x6E;&#x6F;&#x74;&#x68;&#x69;&#x6E;&#x67;&#x20;&#x69;&#x73;&#x20;&#x6C;&#x65;&#x66;&#x74;&#x20;&#x62;&#x65;&#x68;&#x69;&#x6E;&#x64;&#x2E;
+- **&#x49;&#x74;&#x20;&#x6F;&#x6E;&#x6C;&#x79;&#x20;&#x74;&#x79;&#x70;&#x65;&#x73;&#x20;&#x74;&#x65;&#x78;&#x74;&#x20;&#x79;&#x6F;&#x75;&#x20;&#x70;&#x61;&#x73;&#x74;&#x65;&#x64;&#x2E;** &#x49;&#x74;&#x20;&#x74;&#x79;&#x70;&#x65;&#x73;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x77;&#x68;&#x69;&#x63;&#x68;&#x65;&#x76;&#x65;&#x72;&#x20;&#x77;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x20;&#x79;&#x6F;&#x75;&#x20;&#x63;&#x6C;&#x69;&#x63;&#x6B;&#x2C;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x6F;&#x6E;&#x6C;&#x79;&#x20;&#x77;&#x68;&#x65;&#x6E;&#x20;&#x79;&#x6F;&#x75;&#x20;&#x70;&#x72;&#x65;&#x73;&#x73;&#x20;&#x53;&#x74;&#x61;&#x72;&#x74;&#x2E;&#x20;&#x45;&#x73;&#x63;&#x20;&#x73;&#x74;&#x6F;&#x70;&#x73;&#x20;&#x69;&#x74;&#x20;&#x69;&#x6D;&#x6D;&#x65;&#x64;&#x69;&#x61;&#x74;&#x65;&#x6C;&#x79;&#x2E;
 
 ### Antivirus warnings
 
-Some antivirus programs flag apps that simulate keyboard input, or apps packaged with PyInstaller, even when they are harmless. This is called a false positive. If that happens:
+&#x53;&#x6F;&#x6D;&#x65;&#x20;&#x61;&#x6E;&#x74;&#x69;&#x76;&#x69;&#x72;&#x75;&#x73;&#x20;&#x70;&#x72;&#x6F;&#x67;&#x72;&#x61;&#x6D;&#x73;&#x20;&#x66;&#x6C;&#x61;&#x67;&#x20;&#x61;&#x70;&#x70;&#x73;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x73;&#x69;&#x6D;&#x75;&#x6C;&#x61;&#x74;&#x65;&#x20;&#x6B;&#x65;&#x79;&#x62;&#x6F;&#x61;&#x72;&#x64;&#x20;&#x69;&#x6E;&#x70;&#x75;&#x74;&#x2C;&#x20;&#x6F;&#x72;&#x20;&#x61;&#x70;&#x70;&#x73;&#x20;&#x70;&#x61;&#x63;&#x6B;&#x61;&#x67;&#x65;&#x64;&#x20;&#x77;&#x69;&#x74;&#x68;&#x20;&#x50;&#x79;&#x49;&#x6E;&#x73;&#x74;&#x61;&#x6C;&#x6C;&#x65;&#x72;&#x2C;&#x20;&#x65;&#x76;&#x65;&#x6E;&#x20;&#x77;&#x68;&#x65;&#x6E;&#x20;&#x74;&#x68;&#x65;&#x79;&#x20;&#x61;&#x72;&#x65;&#x20;&#x68;&#x61;&#x72;&#x6D;&#x6C;&#x65;&#x73;&#x73;&#x2E;&#x20;&#x54;&#x68;&#x69;&#x73;&#x20;&#x69;&#x73;&#x20;&#x63;&#x61;&#x6C;&#x6C;&#x65;&#x64;&#x20;&#x61;&#x20;&#x66;&#x61;&#x6C;&#x73;&#x65;&#x20;&#x70;&#x6F;&#x73;&#x69;&#x74;&#x69;&#x76;&#x65;&#x2E;&#x20;&#x49;&#x66;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x68;&#x61;&#x70;&#x70;&#x65;&#x6E;&#x73;&#x3A;
 
-- Upload `AutoTyper.exe` to [VirusTotal](https://www.virustotal.com) and look at the full result. One or two obscure engines flagging a PyInstaller file is a common false alarm.
-- Or skip the exe completely and [run it from source](#run-from-source) or [build it yourself](#build-it-yourself).
+- &#x55;&#x70;&#x6C;&#x6F;&#x61;&#x64;&#x20;`AutoTyper.exe` &#x74;&#x6F;&#x20;[VirusTotal](https://www.virustotal.com) &#x61;&#x6E;&#x64;&#x20;&#x6C;&#x6F;&#x6F;&#x6B;&#x20;&#x61;&#x74;&#x20;&#x74;&#x68;&#x65;&#x20;&#x66;&#x75;&#x6C;&#x6C;&#x20;&#x72;&#x65;&#x73;&#x75;&#x6C;&#x74;&#x2E;&#x20;&#x4F;&#x6E;&#x65;&#x20;&#x6F;&#x72;&#x20;&#x74;&#x77;&#x6F;&#x20;&#x6F;&#x62;&#x73;&#x63;&#x75;&#x72;&#x65;&#x20;&#x65;&#x6E;&#x67;&#x69;&#x6E;&#x65;&#x73;&#x20;&#x66;&#x6C;&#x61;&#x67;&#x67;&#x69;&#x6E;&#x67;&#x20;&#x61;&#x20;&#x50;&#x79;&#x49;&#x6E;&#x73;&#x74;&#x61;&#x6C;&#x6C;&#x65;&#x72;&#x20;&#x66;&#x69;&#x6C;&#x65;&#x20;&#x69;&#x73;&#x20;&#x61;&#x20;&#x63;&#x6F;&#x6D;&#x6D;&#x6F;&#x6E;&#x20;&#x66;&#x61;&#x6C;&#x73;&#x65;&#x20;&#x61;&#x6C;&#x61;&#x72;&#x6D;&#x2E;
+- &#x4F;&#x72;&#x20;&#x73;&#x6B;&#x69;&#x70;&#x20;&#x74;&#x68;&#x65;&#x20;&#x65;&#x78;&#x65;&#x20;&#x63;&#x6F;&#x6D;&#x70;&#x6C;&#x65;&#x74;&#x65;&#x6C;&#x79;&#x20;&#x61;&#x6E;&#x64;&#x20;[&#x72;&#x75;&#x6E;&#x20;&#x69;&#x74;&#x20;&#x66;&#x72;&#x6F;&#x6D;&#x20;&#x73;&#x6F;&#x75;&#x72;&#x63;&#x65;](#run-from-source) &#x6F;&#x72;&#x20;[&#x62;&#x75;&#x69;&#x6C;&#x64;&#x20;&#x69;&#x74;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x73;&#x65;&#x6C;&#x66;](#build-it-yourself)&#x2E;
 
 ### Verify your download
 
-Each release lists a SHA-256 checksum. To check that your file matches, open PowerShell in the download folder and run:
+&#x45;&#x61;&#x63;&#x68;&#x20;&#x72;&#x65;&#x6C;&#x65;&#x61;&#x73;&#x65;&#x20;&#x6C;&#x69;&#x73;&#x74;&#x73;&#x20;&#x61;&#x20;&#x53;&#x48;&#x41;&#x2D;&#x32;&#x35;&#x36;&#x20;&#x63;&#x68;&#x65;&#x63;&#x6B;&#x73;&#x75;&#x6D;&#x2E;&#x20;&#x54;&#x6F;&#x20;&#x63;&#x68;&#x65;&#x63;&#x6B;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x20;&#x66;&#x69;&#x6C;&#x65;&#x20;&#x6D;&#x61;&#x74;&#x63;&#x68;&#x65;&#x73;&#x2C;&#x20;&#x6F;&#x70;&#x65;&#x6E;&#x20;&#x50;&#x6F;&#x77;&#x65;&#x72;&#x53;&#x68;&#x65;&#x6C;&#x6C;&#x20;&#x69;&#x6E;&#x20;&#x74;&#x68;&#x65;&#x20;&#x64;&#x6F;&#x77;&#x6E;&#x6C;&#x6F;&#x61;&#x64;&#x20;&#x66;&#x6F;&#x6C;&#x64;&#x65;&#x72;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x72;&#x75;&#x6E;&#x3A;
 
 ```
 Get-FileHash .\AutoTyper.exe -Algorithm SHA256
 ```
 
-The result should match the checksum on the release page.
+&#x54;&#x68;&#x65;&#x20;&#x72;&#x65;&#x73;&#x75;&#x6C;&#x74;&#x20;&#x73;&#x68;&#x6F;&#x75;&#x6C;&#x64;&#x20;&#x6D;&#x61;&#x74;&#x63;&#x68;&#x20;&#x74;&#x68;&#x65;&#x20;&#x63;&#x68;&#x65;&#x63;&#x6B;&#x73;&#x75;&#x6D;&#x20;&#x6F;&#x6E;&#x20;&#x74;&#x68;&#x65;&#x20;&#x72;&#x65;&#x6C;&#x65;&#x61;&#x73;&#x65;&#x20;&#x70;&#x61;&#x67;&#x65;&#x2E;
 
 ---
 
 ## Features
 
-- Types into any app or web page: browsers, editors, chat windows, forms
-- Adjustable **speed**, **typo chance** and **speed variation**, each with a slider and a number box that stay in sync
-- Typos get noticed and fixed with Backspace, like a person would
-- Natural pauses at punctuation, plus optional late typo fixes
-- Presets: **Careful**, **Casual**, **Fast**, **Chaos**
-- Start delay (countdown) so you have time to click into the target field
-- Live preview with progress bar and estimated time left
-- Global hotkeys: **F8** start, **F9** pause, **Esc** stop. All rebindable, including combos like Ctrl+Alt+T
-- 12 themes, window opacity, always-on-top and adjustable UI size
-- Settings save automatically, with a "Reset all settings" button
-- Small, smooth interface that always fits on your screen
+- &#x54;&#x79;&#x70;&#x65;&#x73;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x61;&#x6E;&#x79;&#x20;&#x61;&#x70;&#x70;&#x20;&#x6F;&#x72;&#x20;&#x77;&#x65;&#x62;&#x20;&#x70;&#x61;&#x67;&#x65;&#x3A;&#x20;&#x62;&#x72;&#x6F;&#x77;&#x73;&#x65;&#x72;&#x73;&#x2C;&#x20;&#x65;&#x64;&#x69;&#x74;&#x6F;&#x72;&#x73;&#x2C;&#x20;&#x63;&#x68;&#x61;&#x74;&#x20;&#x77;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x73;&#x2C;&#x20;&#x66;&#x6F;&#x72;&#x6D;&#x73;
+- &#x41;&#x64;&#x6A;&#x75;&#x73;&#x74;&#x61;&#x62;&#x6C;&#x65;&#x20;**&#x73;&#x70;&#x65;&#x65;&#x64;**&#x2C;&#x20;**&#x74;&#x79;&#x70;&#x6F;&#x20;&#x63;&#x68;&#x61;&#x6E;&#x63;&#x65;**&#x20;&#x61;&#x6E;&#x64;&#x20;**&#x73;&#x70;&#x65;&#x65;&#x64;&#x20;&#x76;&#x61;&#x72;&#x69;&#x61;&#x74;&#x69;&#x6F;&#x6E;**&#x2C;&#x20;&#x65;&#x61;&#x63;&#x68;&#x20;&#x77;&#x69;&#x74;&#x68;&#x20;&#x61;&#x20;&#x73;&#x6C;&#x69;&#x64;&#x65;&#x72;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x61;&#x20;&#x6E;&#x75;&#x6D;&#x62;&#x65;&#x72;&#x20;&#x62;&#x6F;&#x78;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x73;&#x74;&#x61;&#x79;&#x20;&#x69;&#x6E;&#x20;&#x73;&#x79;&#x6E;&#x63;
+- &#x54;&#x79;&#x70;&#x6F;&#x73;&#x20;&#x67;&#x65;&#x74;&#x20;&#x6E;&#x6F;&#x74;&#x69;&#x63;&#x65;&#x64;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x66;&#x69;&#x78;&#x65;&#x64;&#x20;&#x77;&#x69;&#x74;&#x68;&#x20;&#x42;&#x61;&#x63;&#x6B;&#x73;&#x70;&#x61;&#x63;&#x65;&#x2C;&#x20;&#x6C;&#x69;&#x6B;&#x65;&#x20;&#x61;&#x20;&#x70;&#x65;&#x72;&#x73;&#x6F;&#x6E;&#x20;&#x77;&#x6F;&#x75;&#x6C;&#x64;
+- &#x4E;&#x61;&#x74;&#x75;&#x72;&#x61;&#x6C;&#x20;&#x70;&#x61;&#x75;&#x73;&#x65;&#x73;&#x20;&#x61;&#x74;&#x20;&#x70;&#x75;&#x6E;&#x63;&#x74;&#x75;&#x61;&#x74;&#x69;&#x6F;&#x6E;&#x2C;&#x20;&#x70;&#x6C;&#x75;&#x73;&#x20;&#x6F;&#x70;&#x74;&#x69;&#x6F;&#x6E;&#x61;&#x6C;&#x20;&#x6C;&#x61;&#x74;&#x65;&#x20;&#x74;&#x79;&#x70;&#x6F;&#x20;&#x66;&#x69;&#x78;&#x65;&#x73;
+- &#x50;&#x72;&#x65;&#x73;&#x65;&#x74;&#x73;&#x3A;&#x20;**&#x43;&#x61;&#x72;&#x65;&#x66;&#x75;&#x6C;**&#x2C;&#x20;**&#x43;&#x61;&#x73;&#x75;&#x61;&#x6C;**&#x2C;&#x20;**&#x46;&#x61;&#x73;&#x74;**&#x2C;&#x20;**&#x43;&#x68;&#x61;&#x6F;&#x73;**
+- &#x53;&#x74;&#x61;&#x72;&#x74;&#x20;&#x64;&#x65;&#x6C;&#x61;&#x79;&#x20;&#x28;&#x63;&#x6F;&#x75;&#x6E;&#x74;&#x64;&#x6F;&#x77;&#x6E;&#x29;&#x20;&#x73;&#x6F;&#x20;&#x79;&#x6F;&#x75;&#x20;&#x68;&#x61;&#x76;&#x65;&#x20;&#x74;&#x69;&#x6D;&#x65;&#x20;&#x74;&#x6F;&#x20;&#x63;&#x6C;&#x69;&#x63;&#x6B;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x74;&#x68;&#x65;&#x20;&#x74;&#x61;&#x72;&#x67;&#x65;&#x74;&#x20;&#x66;&#x69;&#x65;&#x6C;&#x64;
+- &#x4C;&#x69;&#x76;&#x65;&#x20;&#x70;&#x72;&#x65;&#x76;&#x69;&#x65;&#x77;&#x20;&#x77;&#x69;&#x74;&#x68;&#x20;&#x70;&#x72;&#x6F;&#x67;&#x72;&#x65;&#x73;&#x73;&#x20;&#x62;&#x61;&#x72;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x65;&#x73;&#x74;&#x69;&#x6D;&#x61;&#x74;&#x65;&#x64;&#x20;&#x74;&#x69;&#x6D;&#x65;&#x20;&#x6C;&#x65;&#x66;&#x74;
+- &#x47;&#x6C;&#x6F;&#x62;&#x61;&#x6C;&#x20;&#x68;&#x6F;&#x74;&#x6B;&#x65;&#x79;&#x73;&#x3A;&#x20;**&#x46;&#x38;**&#x20;&#x73;&#x74;&#x61;&#x72;&#x74;&#x2C;&#x20;**&#x46;&#x39;**&#x20;&#x70;&#x61;&#x75;&#x73;&#x65;&#x2C;&#x20;**&#x45;&#x73;&#x63;**&#x20;&#x73;&#x74;&#x6F;&#x70;&#x2E;&#x20;&#x41;&#x6C;&#x6C;&#x20;&#x72;&#x65;&#x62;&#x69;&#x6E;&#x64;&#x61;&#x62;&#x6C;&#x65;&#x2C;&#x20;&#x69;&#x6E;&#x63;&#x6C;&#x75;&#x64;&#x69;&#x6E;&#x67;&#x20;&#x63;&#x6F;&#x6D;&#x62;&#x6F;&#x73;&#x20;&#x6C;&#x69;&#x6B;&#x65;&#x20;&#x43;&#x74;&#x72;&#x6C;&#x2B;&#x41;&#x6C;&#x74;&#x2B;&#x54;
+- &#x31;&#x32;&#x20;&#x74;&#x68;&#x65;&#x6D;&#x65;&#x73;&#x2C;&#x20;&#x77;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x20;&#x6F;&#x70;&#x61;&#x63;&#x69;&#x74;&#x79;&#x2C;&#x20;&#x61;&#x6C;&#x77;&#x61;&#x79;&#x73;&#x2D;&#x6F;&#x6E;&#x2D;&#x74;&#x6F;&#x70;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x61;&#x64;&#x6A;&#x75;&#x73;&#x74;&#x61;&#x62;&#x6C;&#x65;&#x20;&#x55;&#x49;&#x20;&#x73;&#x69;&#x7A;&#x65;
+- &#x53;&#x65;&#x74;&#x74;&#x69;&#x6E;&#x67;&#x73;&#x20;&#x73;&#x61;&#x76;&#x65;&#x20;&#x61;&#x75;&#x74;&#x6F;&#x6D;&#x61;&#x74;&#x69;&#x63;&#x61;&#x6C;&#x6C;&#x79;&#x2C;&#x20;&#x77;&#x69;&#x74;&#x68;&#x20;&#x61;&#x20;&#x22;&#x52;&#x65;&#x73;&#x65;&#x74;&#x20;&#x61;&#x6C;&#x6C;&#x20;&#x73;&#x65;&#x74;&#x74;&#x69;&#x6E;&#x67;&#x73;&#x22;&#x20;&#x62;&#x75;&#x74;&#x74;&#x6F;&#x6E;
+- &#x53;&#x6D;&#x61;&#x6C;&#x6C;&#x2C;&#x20;&#x73;&#x6D;&#x6F;&#x6F;&#x74;&#x68;&#x20;&#x69;&#x6E;&#x74;&#x65;&#x72;&#x66;&#x61;&#x63;&#x65;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x61;&#x6C;&#x77;&#x61;&#x79;&#x73;&#x20;&#x66;&#x69;&#x74;&#x73;&#x20;&#x6F;&#x6E;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x20;&#x73;&#x63;&#x72;&#x65;&#x65;&#x6E;
 
 ---
 
 ## How to use it
 
-1. Open `AutoTyper.exe` and paste your text into the box.
-2. Pick a preset, or set speed, typo chance and variation yourself.
-3. Press **Start** (or **F8**).
-4. Click into the text field where it should type before the countdown ends.
-5. **F9** pauses and resumes. **Esc** stops.
+1. &#x4F;&#x70;&#x65;&#x6E;&#x20;`AutoTyper.exe` &#x61;&#x6E;&#x64;&#x20;&#x70;&#x61;&#x73;&#x74;&#x65;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x20;&#x74;&#x65;&#x78;&#x74;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x74;&#x68;&#x65;&#x20;&#x62;&#x6F;&#x78;&#x2E;
+2. &#x50;&#x69;&#x63;&#x6B;&#x20;&#x61;&#x20;&#x70;&#x72;&#x65;&#x73;&#x65;&#x74;&#x2C;&#x20;&#x6F;&#x72;&#x20;&#x73;&#x65;&#x74;&#x20;&#x73;&#x70;&#x65;&#x65;&#x64;&#x2C;&#x20;&#x74;&#x79;&#x70;&#x6F;&#x20;&#x63;&#x68;&#x61;&#x6E;&#x63;&#x65;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x76;&#x61;&#x72;&#x69;&#x61;&#x74;&#x69;&#x6F;&#x6E;&#x20;&#x79;&#x6F;&#x75;&#x72;&#x73;&#x65;&#x6C;&#x66;&#x2E;
+3. &#x50;&#x72;&#x65;&#x73;&#x73;&#x20;**&#x53;&#x74;&#x61;&#x72;&#x74;**&#x20;&#x28;&#x6F;&#x72;&#x20;**&#x46;&#x38;**&#x29;&#x2E;
+4. &#x43;&#x6C;&#x69;&#x63;&#x6B;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x74;&#x68;&#x65;&#x20;&#x74;&#x65;&#x78;&#x74;&#x20;&#x66;&#x69;&#x65;&#x6C;&#x64;&#x20;&#x77;&#x68;&#x65;&#x72;&#x65;&#x20;&#x69;&#x74;&#x20;&#x73;&#x68;&#x6F;&#x75;&#x6C;&#x64;&#x20;&#x74;&#x79;&#x70;&#x65;&#x20;&#x62;&#x65;&#x66;&#x6F;&#x72;&#x65;&#x20;&#x74;&#x68;&#x65;&#x20;&#x63;&#x6F;&#x75;&#x6E;&#x74;&#x64;&#x6F;&#x77;&#x6E;&#x20;&#x65;&#x6E;&#x64;&#x73;&#x2E;
+5. **&#x46;&#x39;** &#x70;&#x61;&#x75;&#x73;&#x65;&#x73;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x72;&#x65;&#x73;&#x75;&#x6D;&#x65;&#x73;&#x2E; **&#x45;&#x73;&#x63;** &#x73;&#x74;&#x6F;&#x70;&#x73;&#x2E;
 
 ---
 
 ## What it's useful for
 
-- **Accessibility:** help for people who find long typing painful or difficult
-- **Repetitive data entry:** fill the same text into forms or fields again and again
-- **Testing:** simulate human typing to test forms, editors and input handling
-- **Demos and screen recordings:** clean, repeatable typing for tutorials and videos
-- **Typing and UI experiments:** try realistic typing patterns
+- **&#x41;&#x63;&#x63;&#x65;&#x73;&#x73;&#x69;&#x62;&#x69;&#x6C;&#x69;&#x74;&#x79;&#x3A;** &#x68;&#x65;&#x6C;&#x70;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x70;&#x65;&#x6F;&#x70;&#x6C;&#x65;&#x20;&#x77;&#x68;&#x6F;&#x20;&#x66;&#x69;&#x6E;&#x64;&#x20;&#x6C;&#x6F;&#x6E;&#x67;&#x20;&#x74;&#x79;&#x70;&#x69;&#x6E;&#x67;&#x20;&#x70;&#x61;&#x69;&#x6E;&#x66;&#x75;&#x6C;&#x20;&#x6F;&#x72;&#x20;&#x64;&#x69;&#x66;&#x66;&#x69;&#x63;&#x75;&#x6C;&#x74;
+- **&#x52;&#x65;&#x70;&#x65;&#x74;&#x69;&#x74;&#x69;&#x76;&#x65;&#x20;&#x64;&#x61;&#x74;&#x61;&#x20;&#x65;&#x6E;&#x74;&#x72;&#x79;&#x3A;** &#x66;&#x69;&#x6C;&#x6C;&#x20;&#x74;&#x68;&#x65;&#x20;&#x73;&#x61;&#x6D;&#x65;&#x20;&#x74;&#x65;&#x78;&#x74;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x66;&#x6F;&#x72;&#x6D;&#x73;&#x20;&#x6F;&#x72;&#x20;&#x66;&#x69;&#x65;&#x6C;&#x64;&#x73;&#x20;&#x61;&#x67;&#x61;&#x69;&#x6E;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x61;&#x67;&#x61;&#x69;&#x6E;
+- **&#x54;&#x65;&#x73;&#x74;&#x69;&#x6E;&#x67;&#x3A;** &#x73;&#x69;&#x6D;&#x75;&#x6C;&#x61;&#x74;&#x65;&#x20;&#x68;&#x75;&#x6D;&#x61;&#x6E;&#x20;&#x74;&#x79;&#x70;&#x69;&#x6E;&#x67;&#x20;&#x74;&#x6F;&#x20;&#x74;&#x65;&#x73;&#x74;&#x20;&#x66;&#x6F;&#x72;&#x6D;&#x73;&#x2C;&#x20;&#x65;&#x64;&#x69;&#x74;&#x6F;&#x72;&#x73;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x69;&#x6E;&#x70;&#x75;&#x74;&#x20;&#x68;&#x61;&#x6E;&#x64;&#x6C;&#x69;&#x6E;&#x67;
+- **&#x44;&#x65;&#x6D;&#x6F;&#x73;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x73;&#x63;&#x72;&#x65;&#x65;&#x6E;&#x20;&#x72;&#x65;&#x63;&#x6F;&#x72;&#x64;&#x69;&#x6E;&#x67;&#x73;&#x3A;** &#x63;&#x6C;&#x65;&#x61;&#x6E;&#x2C;&#x20;&#x72;&#x65;&#x70;&#x65;&#x61;&#x74;&#x61;&#x62;&#x6C;&#x65;&#x20;&#x74;&#x79;&#x70;&#x69;&#x6E;&#x67;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x74;&#x75;&#x74;&#x6F;&#x72;&#x69;&#x61;&#x6C;&#x73;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x76;&#x69;&#x64;&#x65;&#x6F;&#x73;
+- **&#x54;&#x79;&#x70;&#x69;&#x6E;&#x67;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x55;&#x49;&#x20;&#x65;&#x78;&#x70;&#x65;&#x72;&#x69;&#x6D;&#x65;&#x6E;&#x74;&#x73;&#x3A;** &#x74;&#x72;&#x79;&#x20;&#x72;&#x65;&#x61;&#x6C;&#x69;&#x73;&#x74;&#x69;&#x63;&#x20;&#x74;&#x79;&#x70;&#x69;&#x6E;&#x67;&#x20;&#x70;&#x61;&#x74;&#x74;&#x65;&#x72;&#x6E;&#x73;
 
 ### Disclaimer
 
-AutoTyper is a tool, and what you use it for is up to you. I'm not responsible for how it's used or for anything that results from using it, including breaking the rules of a school, workplace, website or game. You're responsible for following the rules that apply to you. The software is provided "as is", without warranty of any kind (see the [LICENSE](LICENSE)).
+&#x41;&#x75;&#x74;&#x6F;&#x54;&#x79;&#x70;&#x65;&#x72;&#x20;&#x69;&#x73;&#x20;&#x61;&#x20;&#x74;&#x6F;&#x6F;&#x6C;&#x2C;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x77;&#x68;&#x61;&#x74;&#x20;&#x79;&#x6F;&#x75;&#x20;&#x75;&#x73;&#x65;&#x20;&#x69;&#x74;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x69;&#x73;&#x20;&#x75;&#x70;&#x20;&#x74;&#x6F;&#x20;&#x79;&#x6F;&#x75;&#x2E;&#x20;&#x49;&#x27;&#x6D;&#x20;&#x6E;&#x6F;&#x74;&#x20;&#x72;&#x65;&#x73;&#x70;&#x6F;&#x6E;&#x73;&#x69;&#x62;&#x6C;&#x65;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x68;&#x6F;&#x77;&#x20;&#x69;&#x74;&#x27;&#x73;&#x20;&#x75;&#x73;&#x65;&#x64;&#x20;&#x6F;&#x72;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x61;&#x6E;&#x79;&#x74;&#x68;&#x69;&#x6E;&#x67;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x72;&#x65;&#x73;&#x75;&#x6C;&#x74;&#x73;&#x20;&#x66;&#x72;&#x6F;&#x6D;&#x20;&#x75;&#x73;&#x69;&#x6E;&#x67;&#x20;&#x69;&#x74;&#x2C;&#x20;&#x69;&#x6E;&#x63;&#x6C;&#x75;&#x64;&#x69;&#x6E;&#x67;&#x20;&#x62;&#x72;&#x65;&#x61;&#x6B;&#x69;&#x6E;&#x67;&#x20;&#x74;&#x68;&#x65;&#x20;&#x72;&#x75;&#x6C;&#x65;&#x73;&#x20;&#x6F;&#x66;&#x20;&#x61;&#x20;&#x73;&#x63;&#x68;&#x6F;&#x6F;&#x6C;&#x2C;&#x20;&#x77;&#x6F;&#x72;&#x6B;&#x70;&#x6C;&#x61;&#x63;&#x65;&#x2C;&#x20;&#x77;&#x65;&#x62;&#x73;&#x69;&#x74;&#x65;&#x20;&#x6F;&#x72;&#x20;&#x67;&#x61;&#x6D;&#x65;&#x2E;&#x20;&#x59;&#x6F;&#x75;&#x27;&#x72;&#x65;&#x20;&#x72;&#x65;&#x73;&#x70;&#x6F;&#x6E;&#x73;&#x69;&#x62;&#x6C;&#x65;&#x20;&#x66;&#x6F;&#x72;&#x20;&#x66;&#x6F;&#x6C;&#x6C;&#x6F;&#x77;&#x69;&#x6E;&#x67;&#x20;&#x74;&#x68;&#x65;&#x20;&#x72;&#x75;&#x6C;&#x65;&#x73;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x61;&#x70;&#x70;&#x6C;&#x79;&#x20;&#x74;&#x6F;&#x20;&#x79;&#x6F;&#x75;&#x2E;&#x20;&#x54;&#x68;&#x65;&#x20;&#x73;&#x6F;&#x66;&#x74;&#x77;&#x61;&#x72;&#x65;&#x20;&#x69;&#x73;&#x20;&#x70;&#x72;&#x6F;&#x76;&#x69;&#x64;&#x65;&#x64;&#x20;&#x22;&#x61;&#x73;&#x20;&#x69;&#x73;&#x22;&#x2C;&#x20;&#x77;&#x69;&#x74;&#x68;&#x6F;&#x75;&#x74;&#x20;&#x77;&#x61;&#x72;&#x72;&#x61;&#x6E;&#x74;&#x79;&#x20;&#x6F;&#x66;&#x20;&#x61;&#x6E;&#x79;&#x20;&#x6B;&#x69;&#x6E;&#x64;&#x20;&#x28;&#x73;&#x65;&#x65;&#x20;&#x74;&#x68;&#x65;&#x20;[&#x4C;&#x49;&#x43;&#x45;&#x4E;&#x53;&#x45;](LICENSE)&#x29;&#x2E;
 
 ---
 
 ## Run from source
 
-For people who'd rather not run a downloaded exe. Needs Python 3.10+ on Windows.
+&#x46;&#x6F;&#x72;&#x20;&#x70;&#x65;&#x6F;&#x70;&#x6C;&#x65;&#x20;&#x77;&#x68;&#x6F;&#x27;&#x64;&#x20;&#x72;&#x61;&#x74;&#x68;&#x65;&#x72;&#x20;&#x6E;&#x6F;&#x74;&#x20;&#x72;&#x75;&#x6E;&#x20;&#x61;&#x20;&#x64;&#x6F;&#x77;&#x6E;&#x6C;&#x6F;&#x61;&#x64;&#x65;&#x64;&#x20;&#x65;&#x78;&#x65;&#x2E;&#x20;&#x4E;&#x65;&#x65;&#x64;&#x73;&#x20;&#x50;&#x79;&#x74;&#x68;&#x6F;&#x6E;&#x20;&#x33;&#x2E;&#x31;&#x30;&#x2B;&#x20;&#x6F;&#x6E;&#x20;&#x57;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x73;&#x2E;
 
 ```
 py -m pip install -r requirements.txt
@@ -107,32 +107,32 @@ py autotyper.py
 
 ## Build it yourself
 
-You don't need this to use the app. It's here so anyone can check that the exe matches the source.
+&#x59;&#x6F;&#x75;&#x20;&#x64;&#x6F;&#x6E;&#x27;&#x74;&#x20;&#x6E;&#x65;&#x65;&#x64;&#x20;&#x74;&#x68;&#x69;&#x73;&#x20;&#x74;&#x6F;&#x20;&#x75;&#x73;&#x65;&#x20;&#x74;&#x68;&#x65;&#x20;&#x61;&#x70;&#x70;&#x2E;&#x20;&#x49;&#x74;&#x27;&#x73;&#x20;&#x68;&#x65;&#x72;&#x65;&#x20;&#x73;&#x6F;&#x20;&#x61;&#x6E;&#x79;&#x6F;&#x6E;&#x65;&#x20;&#x63;&#x61;&#x6E;&#x20;&#x63;&#x68;&#x65;&#x63;&#x6B;&#x20;&#x74;&#x68;&#x61;&#x74;&#x20;&#x74;&#x68;&#x65;&#x20;&#x65;&#x78;&#x65;&#x20;&#x6D;&#x61;&#x74;&#x63;&#x68;&#x65;&#x73;&#x20;&#x74;&#x68;&#x65;&#x20;&#x73;&#x6F;&#x75;&#x72;&#x63;&#x65;&#x2E;
 
 ```
 build.bat
 ```
 
-The result is `dist\AutoTyper.exe`. It installs PyInstaller and packs the program into a single file.
+&#x54;&#x68;&#x65;&#x20;&#x72;&#x65;&#x73;&#x75;&#x6C;&#x74;&#x20;&#x69;&#x73;&#x20;`dist\AutoTyper.exe`&#x2E;&#x20;&#x49;&#x74;&#x20;&#x69;&#x6E;&#x73;&#x74;&#x61;&#x6C;&#x6C;&#x73;&#x20;&#x50;&#x79;&#x49;&#x6E;&#x73;&#x74;&#x61;&#x6C;&#x6C;&#x65;&#x72;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x70;&#x61;&#x63;&#x6B;&#x73;&#x20;&#x74;&#x68;&#x65;&#x20;&#x70;&#x72;&#x6F;&#x67;&#x72;&#x61;&#x6D;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x61;&#x20;&#x73;&#x69;&#x6E;&#x67;&#x6C;&#x65;&#x20;&#x66;&#x69;&#x6C;&#x65;&#x2E;
 
 ---
 
 ## Troubleshooting
 
-| Problem | What to try |
+| &#x50;&#x72;&#x6F;&#x62;&#x6C;&#x65;&#x6D; | &#x57;&#x68;&#x61;&#x74;&#x20;&#x74;&#x6F;&#x20;&#x74;&#x72;&#x79; |
 |---|---|
-| Nothing gets typed | Click into the target text field **after** pressing Start, before the countdown ends. |
-| Typing doesn't work in one specific app | Windows doesn't let normal programs type into apps running as administrator. Run AutoTyper as administrator too. |
-| Hotkeys don't respond | Another program may be using the same key. Change it under **Settings → Keybinds**. |
-| Window looks too big or small | **Settings → Appearance → UI size**, or **Settings → Behavior → Reset all settings**. |
-| Want a clean start | Close the app and delete `%APPDATA%\AutoTyper`. |
+| &#x4E;&#x6F;&#x74;&#x68;&#x69;&#x6E;&#x67;&#x20;&#x67;&#x65;&#x74;&#x73;&#x20;&#x74;&#x79;&#x70;&#x65;&#x64; | &#x43;&#x6C;&#x69;&#x63;&#x6B;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x74;&#x68;&#x65;&#x20;&#x74;&#x61;&#x72;&#x67;&#x65;&#x74;&#x20;&#x74;&#x65;&#x78;&#x74;&#x20;&#x66;&#x69;&#x65;&#x6C;&#x64;&#x20;**&#x61;&#x66;&#x74;&#x65;&#x72;**&#x20;&#x70;&#x72;&#x65;&#x73;&#x73;&#x69;&#x6E;&#x67;&#x20;&#x53;&#x74;&#x61;&#x72;&#x74;&#x2C;&#x20;&#x62;&#x65;&#x66;&#x6F;&#x72;&#x65;&#x20;&#x74;&#x68;&#x65;&#x20;&#x63;&#x6F;&#x75;&#x6E;&#x74;&#x64;&#x6F;&#x77;&#x6E;&#x20;&#x65;&#x6E;&#x64;&#x73;&#x2E; |
+| &#x54;&#x79;&#x70;&#x69;&#x6E;&#x67;&#x20;&#x64;&#x6F;&#x65;&#x73;&#x6E;&#x27;&#x74;&#x20;&#x77;&#x6F;&#x72;&#x6B;&#x20;&#x69;&#x6E;&#x20;&#x6F;&#x6E;&#x65;&#x20;&#x73;&#x70;&#x65;&#x63;&#x69;&#x66;&#x69;&#x63;&#x20;&#x61;&#x70;&#x70; | &#x57;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x73;&#x20;&#x64;&#x6F;&#x65;&#x73;&#x6E;&#x27;&#x74;&#x20;&#x6C;&#x65;&#x74;&#x20;&#x6E;&#x6F;&#x72;&#x6D;&#x61;&#x6C;&#x20;&#x70;&#x72;&#x6F;&#x67;&#x72;&#x61;&#x6D;&#x73;&#x20;&#x74;&#x79;&#x70;&#x65;&#x20;&#x69;&#x6E;&#x74;&#x6F;&#x20;&#x61;&#x70;&#x70;&#x73;&#x20;&#x72;&#x75;&#x6E;&#x6E;&#x69;&#x6E;&#x67;&#x20;&#x61;&#x73;&#x20;&#x61;&#x64;&#x6D;&#x69;&#x6E;&#x69;&#x73;&#x74;&#x72;&#x61;&#x74;&#x6F;&#x72;&#x2E;&#x20;&#x52;&#x75;&#x6E;&#x20;&#x41;&#x75;&#x74;&#x6F;&#x54;&#x79;&#x70;&#x65;&#x72;&#x20;&#x61;&#x73;&#x20;&#x61;&#x64;&#x6D;&#x69;&#x6E;&#x69;&#x73;&#x74;&#x72;&#x61;&#x74;&#x6F;&#x72;&#x20;&#x74;&#x6F;&#x6F;&#x2E; |
+| &#x48;&#x6F;&#x74;&#x6B;&#x65;&#x79;&#x73;&#x20;&#x64;&#x6F;&#x6E;&#x27;&#x74;&#x20;&#x72;&#x65;&#x73;&#x70;&#x6F;&#x6E;&#x64; | &#x41;&#x6E;&#x6F;&#x74;&#x68;&#x65;&#x72;&#x20;&#x70;&#x72;&#x6F;&#x67;&#x72;&#x61;&#x6D;&#x20;&#x6D;&#x61;&#x79;&#x20;&#x62;&#x65;&#x20;&#x75;&#x73;&#x69;&#x6E;&#x67;&#x20;&#x74;&#x68;&#x65;&#x20;&#x73;&#x61;&#x6D;&#x65;&#x20;&#x6B;&#x65;&#x79;&#x2E;&#x20;&#x43;&#x68;&#x61;&#x6E;&#x67;&#x65;&#x20;&#x69;&#x74;&#x20;&#x75;&#x6E;&#x64;&#x65;&#x72;&#x20;**&#x53;&#x65;&#x74;&#x74;&#x69;&#x6E;&#x67;&#x73;&#x20;&#x2192;&#x20;&#x4B;&#x65;&#x79;&#x62;&#x69;&#x6E;&#x64;&#x73;**. |
+| &#x57;&#x69;&#x6E;&#x64;&#x6F;&#x77;&#x20;&#x6C;&#x6F;&#x6F;&#x6B;&#x73;&#x20;&#x74;&#x6F;&#x6F;&#x20;&#x62;&#x69;&#x67;&#x20;&#x6F;&#x72;&#x20;&#x73;&#x6D;&#x61;&#x6C;&#x6C; | **&#x53;&#x65;&#x74;&#x74;&#x69;&#x6E;&#x67;&#x73;&#x20;&#x2192;&#x20;&#x41;&#x70;&#x70;&#x65;&#x61;&#x72;&#x61;&#x6E;&#x63;&#x65;&#x20;&#x2192;&#x20;&#x55;&#x49;&#x20;&#x73;&#x69;&#x7A;&#x65;**, &#x6F;&#x72;&#x20;**&#x53;&#x65;&#x74;&#x74;&#x69;&#x6E;&#x67;&#x73;&#x20;&#x2192;&#x20;&#x42;&#x65;&#x68;&#x61;&#x76;&#x69;&#x6F;&#x72;&#x20;&#x2192;&#x20;&#x52;&#x65;&#x73;&#x65;&#x74;&#x20;&#x61;&#x6C;&#x6C;&#x20;&#x73;&#x65;&#x74;&#x74;&#x69;&#x6E;&#x67;&#x73;**. |
+| &#x57;&#x61;&#x6E;&#x74;&#x20;&#x61;&#x20;&#x63;&#x6C;&#x65;&#x61;&#x6E;&#x20;&#x73;&#x74;&#x61;&#x72;&#x74; | &#x43;&#x6C;&#x6F;&#x73;&#x65;&#x20;&#x74;&#x68;&#x65;&#x20;&#x61;&#x70;&#x70;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x64;&#x65;&#x6C;&#x65;&#x74;&#x65;&#x20;`%APPDATA%\AutoTyper`&#x2E; |
 
 ---
 
 ## Contributing
 
-Bug reports and ideas are welcome. Open an [issue](../../issues). Pull requests are fine too.
+&#x42;&#x75;&#x67;&#x20;&#x72;&#x65;&#x70;&#x6F;&#x72;&#x74;&#x73;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x69;&#x64;&#x65;&#x61;&#x73;&#x20;&#x61;&#x72;&#x65;&#x20;&#x77;&#x65;&#x6C;&#x63;&#x6F;&#x6D;&#x65;&#x2E;&#x20;&#x4F;&#x70;&#x65;&#x6E;&#x20;&#x61;&#x6E;&#x20;[&#x69;&#x73;&#x73;&#x75;&#x65;](../../issues)&#x2E;&#x20;&#x50;&#x75;&#x6C;&#x6C;&#x20;&#x72;&#x65;&#x71;&#x75;&#x65;&#x73;&#x74;&#x73;&#x20;&#x61;&#x72;&#x65;&#x20;&#x66;&#x69;&#x6E;&#x65;&#x20;&#x74;&#x6F;&#x6F;&#x2E;
 
 ## License
 
-MIT. Free to use, change and share. See [LICENSE](LICENSE).
+&#x4D;&#x49;&#x54;&#x2E;&#x20;&#x46;&#x72;&#x65;&#x65;&#x20;&#x74;&#x6F;&#x20;&#x75;&#x73;&#x65;&#x2C;&#x20;&#x63;&#x68;&#x61;&#x6E;&#x67;&#x65;&#x20;&#x61;&#x6E;&#x64;&#x20;&#x73;&#x68;&#x61;&#x72;&#x65;&#x2E;&#x20;&#x53;&#x65;&#x65;&#x20;[&#x4C;&#x49;&#x43;&#x45;&#x4E;&#x53;&#x45;](LICENSE)&#x2E;
