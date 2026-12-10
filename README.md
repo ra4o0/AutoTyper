@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="AutoTyper.png" alt="AutoTyper" width="180">
+  <img src="&#x41;&#x75;&#x74;&#x6F;&#x54;&#x79;&#x70;&#x65;&#x72;&#x2E;&#x70;&#x6E;&#x67;" alt="&#x41;&#x75;&#x74;&#x6F;&#x54;&#x79;&#x70;&#x65;&#x72;" width="&#x31;&#x38;&#x30;">
 </p>
 
 # AutoTyper
