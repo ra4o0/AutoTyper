@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="AutoTyper.png" alt="AutoTyper" width="180">
+</p>
+
 # AutoTyper
 
 **Paste your text, click any text box, and AutoTyper types it out for you** with natural speed, optional typos and automatic corrections.
